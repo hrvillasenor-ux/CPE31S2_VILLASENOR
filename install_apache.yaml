@@ -6,6 +6,9 @@
     - name: installing  Apache2
       apt:
           name: apache2
+    - name: Installing python3 and pip3
+      apt:
+          name: python3-pip
     - name: Ping
       ansible.builtin.ping:
 

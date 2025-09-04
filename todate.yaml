@@ -1,0 +1,19 @@
+---
+  - hosts: dbserver
+    become: true
+    tasks:
+
+    - name: Update CentOs
+      dnf:
+          name:  "*"
+          state: latest
+          update_cache: yes
+
+    - name: Upgrade CentOs
+      dnf:
+          name:  "*"
+          state: latest
+
+    - name: Ping
+      ansible.builtin.ping:
+
